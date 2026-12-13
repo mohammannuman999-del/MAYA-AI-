@@ -12,3 +12,8 @@ data/*.json
 *.backup2
 *.tar.gz
 .env
+
+# Debug logs and temporary files
+*-debug.txt
+wrapper-debug.txt
+maya.py.before-*
