@@ -1,0 +1,6 @@
+{
+  "name": "VEXARA AI 3.0",
+  "description": "Futuristic Bengali-first personal Android AI control system with Gemini multimodal intelligence, animated female AI avatar, continuous Bangla voice, CameraX vision, MediaProjection screen share, memory vault, and task dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

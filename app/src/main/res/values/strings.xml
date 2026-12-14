@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VEXARA AI 3.0</string>
+    <string name="vexara_subtitle">ভবিষ্যৎমুখী ব্যক্তিগত এআই কন্ট্রোল সিস্টেম • Numan Boss</string>
+    <string name="notification_channel_name">VEXARA Reminders</string>
+    <string name="notification_channel_desc">Alarms, task reminders, and assistant alerts from VEXARA</string>
+    <string name="screen_share_channel_name">VEXARA Screen Share</string>
+    <string name="screen_share_channel_desc">Active Android MediaProjection screen sharing indicator</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_transcript">Transcript</string>
+    <string name="tab_camera">Camera</string>
+    <string name="tab_screen">Screen</string>
+    <string name="tab_tasks">Tasks</string>
+    <string name="tab_memory">Memory</string>
+    <string name="tab_soul">Soul</string>
+    <string name="tab_settings">Settings</string>
+    <string name="mic_start_desc">Start voice listening</string>
+    <string name="mic_stop_desc">Stop voice listening</string>
+    <string name="stop_speaking_desc">Stop AI</string>
+    <string name="start_ai_desc">Start AI voice session</string>
+    <string name="send_message_desc">Send message</string>
+    <string name="continuous_mode_desc">Toggle continuous conversation mode</string>
+    <string name="settings_open_desc">Open settings</string>
+    <string name="avatar_desc">VEXARA AI 3.0 Futuristic Female Assistant Avatar</string>
+    <string name="banner_desc">VEXARA neon cosmic header backdrop</string>
+    <string name="input_placeholder">বাংলা, Banglish বা English-এ লিখুন...</string>
+</resources>
